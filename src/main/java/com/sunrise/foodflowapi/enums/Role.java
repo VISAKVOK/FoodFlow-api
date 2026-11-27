@@ -1,9 +1,15 @@
 package com.sunrise.foodflowapi.enums;
 
 // used at user status class
-public enum Roles {
+
+import lombok.Getter;
+
+@Getter
+public enum Role {
 
     ADMIN,
-    
+    USER,
+    DRIVER,
+    RESTAURANT_OWNER
 
 }

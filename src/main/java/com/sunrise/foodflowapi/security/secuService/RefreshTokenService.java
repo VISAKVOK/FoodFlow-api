@@ -1,11 +1,9 @@
-package com.sunrise.foodflowapi.service;
-
-import com.sunrise.foodflowapi.entity.AppUser;
+package com.sunrise.foodflowapi.security.secuService;
 
 public interface RefreshTokenService {
 
-    String createdRefreshToken (AppUser user);
-    void revokeRefreshToken(String rawRefreshToken);
-    long getExpirationSeconds();
+    String issue(String email);
+    String use(String token);
+    void revoke(String token);
 
 }

@@ -1,4 +1,9 @@
 package com.sunrise.foodflowapi.dto.auth;
 
-public record RefreshRequest() {
+import jakarta.validation.constraints.NotBlank;
+
+public record RefreshRequest(
+        @NotBlank(message = "refreshToken must not be blank")
+        String refreshToken) {
+
 }

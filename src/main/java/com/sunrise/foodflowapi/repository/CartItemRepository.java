@@ -1,4 +1,8 @@
 package com.sunrise.foodflowapi.repository;
 
-public interface CartItemRepository {
+import com.sunrise.foodflowapi.entity.CartItem;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CartItemRepository extends JpaRepository<CartItem, Long> {
+
 }

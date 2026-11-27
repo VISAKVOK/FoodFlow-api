@@ -1,4 +1,4 @@
-package com.sunrise.foodflowapi.service.IMPL;
+package com.sunrise.foodflowapi.security.secuImpl;
 
 import com.sunrise.foodflowapi.entity.RefreshToken;
 import com.sunrise.foodflowapi.exception.InvalidRefreshTokenException;

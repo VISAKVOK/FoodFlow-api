@@ -1,4 +1,13 @@
 package com.sunrise.foodflowapi.repository;
 
-public interface MenuCategoryRespository {
+import com.sunrise.foodflowapi.entity.MenuCategory;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface MenuCategoryRepository extends JpaRepository<MenuCategory, Long> {
+
+
+    List<MenuCategory> findByRestaurantRestaurantId(Long restaurantRestaurantId);
+
 }

@@ -1,4 +1,12 @@
 package com.sunrise.foodflowapi.dto;
 
-public record OrderItemAddOnResponse() {
+import java.math.BigDecimal;
+
+public record OrderItemAddOnResponse(
+
+        Long orderItemAddOnId,
+        String addOnName,
+        BigDecimal price,
+        Integer quantity
+) {
 }

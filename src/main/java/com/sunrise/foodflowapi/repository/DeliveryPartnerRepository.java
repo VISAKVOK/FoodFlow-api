@@ -1,4 +1,9 @@
 package com.sunrise.foodflowapi.repository;
 
-public interface DeliveryPartnerRepository {
+import com.sunrise.foodflowapi.entity.DeliveryPartners;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface DeliveryPartnerRepository extends JpaRepository<DeliveryPartners, Long> {
+
+
 }

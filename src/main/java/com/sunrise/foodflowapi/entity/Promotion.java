@@ -1,7 +1,5 @@
-package com.sunrise.foodflowapi.controller;
+package com.sunrise.foodflowapi.entity;
 
-import com.sunrise.foodflowapi.entity.Order;
-import com.sunrise.foodflowapi.entity.Restaurant;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -31,7 +29,7 @@ public class Promotion {
     private Double minimumOrder;
     private LocalDateTime startDate;
     private LocalDateTime endDate;
-    private boolean isActive;
+    private Boolean active;
 
     @OneToMany(mappedBy = "promotion", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Order> orders;

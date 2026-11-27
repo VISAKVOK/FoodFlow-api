@@ -1,4 +1,13 @@
 package com.sunrise.foodflowapi.dto;
 
-public record RestaurantHourResponse() {
+import java.sql.Time;
+
+public record RestaurantHourResponse(
+
+        Long hourId,
+        String dayOfWeek,
+        Time openTime,
+        Time closeTime,
+        boolean isClose
+) {
 }

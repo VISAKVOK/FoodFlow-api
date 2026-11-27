@@ -1,4 +1,13 @@
 package com.sunrise.foodflowapi.dto;
 
-public record DeliveryRequest() {
+import com.sunrise.foodflowapi.enums.DeliveryStatus;
+
+import java.time.LocalDateTime;
+
+public record DeliveryRequest(
+
+        DeliveryStatus deliveryStatus,
+        LocalDateTime pickUpTime,
+        LocalDateTime deliveredTime
+) {
 }

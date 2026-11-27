@@ -1,4 +1,9 @@
 package com.sunrise.foodflowapi.dto;
 
-public record ItemAddOnsRequest() {
+public record ItemAddOnsRequest(
+
+        String addOnName,
+        Double price,
+        Boolean isAvailable
+) {
 }

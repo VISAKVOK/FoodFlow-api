@@ -1,4 +1,11 @@
 package com.sunrise.foodflowapi.dto;
 
-public record CartResponse() {
+import java.time.LocalDateTime;
+
+public record CartResponse(
+
+        Long cartId,
+        LocalDateTime createdAt,
+        LocalDateTime updatedAt
+) {
 }

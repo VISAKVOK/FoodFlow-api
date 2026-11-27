@@ -1,4 +1,12 @@
 package com.sunrise.foodflowapi.dto;
 
-public record PaymentResponse() {
+import java.time.LocalDateTime;
+
+public record PaymentResponse(
+
+        String paymentStatus,
+        String transactionRefence,
+        LocalDateTime paidAt
+
+) {
 }

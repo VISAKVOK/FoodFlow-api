@@ -9,5 +9,4 @@ public class FoodFlowApiApplication {
     public static void main(String[] args) {
         SpringApplication.run(FoodFlowApiApplication.class, args);
     }
-
 }

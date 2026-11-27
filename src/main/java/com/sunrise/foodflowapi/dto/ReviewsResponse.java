@@ -1,4 +1,12 @@
 package com.sunrise.foodflowapi.dto;
 
-public record ReviewsResponse() {
+import java.time.LocalDateTime;
+
+public record ReviewsResponse(
+
+        Long reviewId,
+        Integer rating,
+        String comment,
+        LocalDateTime createdAt
+) {
 }

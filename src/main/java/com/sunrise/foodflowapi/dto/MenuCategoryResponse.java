@@ -1,4 +1,12 @@
 package com.sunrise.foodflowapi.dto;
 
-public record MenuCategoryRespone() {
+import java.util.List;
+
+public record MenuCategoryResponse(
+
+        Long id,
+        String categoryName,
+        String description,
+        List<MenuItemResponse> items
+) {
 }

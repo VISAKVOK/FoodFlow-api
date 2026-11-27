@@ -1,4 +1,9 @@
 package com.sunrise.foodflowapi.repository;
 
-public interface ItemAddOnsRepository {
+import com.sunrise.foodflowapi.entity.ItemAddOns;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ItemAddOnsRepository extends JpaRepository<ItemAddOns, Long> {
+
+
 }

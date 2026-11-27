@@ -1,4 +1,12 @@
 package com.sunrise.foodflowapi.dto;
 
-public record MenuCategoryRequest() {
+import jakarta.validation.constraints.NotBlank;
+
+public record MenuCategoryRequest(
+
+        @NotBlank(message = "Can't be blank")
+        String categoryName,
+        @NotBlank(message = "Can't be blank")
+        String description
+) {
 }
